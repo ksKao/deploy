@@ -3,5 +3,5 @@ WORKDIR /app
 COPY package.json bun.lock* ./
 RUN bun install --frozen-lockfile --production
 VOLUME /data
-COPY index.ts upload.html ./
+COPY index.ts index.html ./
 CMD ["bun", "index.ts"]
